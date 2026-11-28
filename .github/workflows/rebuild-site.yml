@@ -1,0 +1,17 @@
+# Rebuilds sparkcircuits.com when a release is published, so its download links,
+# version number and changelog point at the new release.
+name: Rebuild website
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Trigger Cloudflare Pages build
+        env:
+          HOOK: ${{ secrets.PAGES_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$HOOK" -o /dev/null
