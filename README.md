@@ -15,6 +15,9 @@ step-by-step build list and a shopping list of real parts (2N3904, LM358, NE555â
 Spark is **free to use** and **closed source**. This repository holds only the releases; the
 source code is not public.
 
+**Website: [sparkcircuits.com](https://sparkcircuits.com)**. No install needed to
+[try Spark in your browser](https://sparkcircuits.com/app/).
+
 ## Download
 
 **[Get Spark from the Microsoft Store](https://apps.microsoft.com/detail/9P9F6BTJGWQS)**
