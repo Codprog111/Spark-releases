@@ -17,9 +17,12 @@ source code is not public.
 
 ## Download
 
-Get the latest version from the **[Releases](../../releases/latest)** page:
+**[Get Spark from the Microsoft Store](https://apps.microsoft.com/detail/9P9F6BTJGWQS)**
+(recommended): signed by Microsoft, no SmartScreen warning, and it updates itself.
 
-- `Spark-<version>-setup.exe`: the installer (recommended). Installs for your user only, no
+Or download it from the **[Releases](../../releases/latest)** page:
+
+- `Spark-<version>-setup.exe`: the installer. Installs for your user only, no
   admin rights needed, and uninstalls from Windows' *Installed apps* list.
 - `Spark-<version>-windows-x64.zip`: the portable version. Unzip anywhere and run `Spark.exe`.
 
